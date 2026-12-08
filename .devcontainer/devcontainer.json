@@ -1,0 +1,14 @@
+{
+    "name": "osm-mcp",
+    "image": "mcr.microsoft.com/devcontainer/python:3.12",
+    "features": {
+        "ghcr.io/devcontainers/features/docker-in-docker:2": {},
+        "ghcr.io/devcontainers/fearures/node:1": {}
+    },
+    "postCreateCommand": "pipx install uv && uv sync",
+    "customizations": {
+        "vscode": {
+            "extensions": ["ms-python.python", "charliemarsh.ruff"]
+        }
+    }
+}
